@@ -53,9 +53,8 @@ HiChat 是本人在《程序设计综合实践》课程中的成果，功能经�
 2. 设置 MySQL 数据库，创建并导入提供的 SQL 模式。
 3. 使用 pip 安装所需的 Python 包：
    ```bash
-   pip install wxPython pymysql
+     pip install wxPython pymysql
 4.运行服务器和客户端脚本：
    ```bash
-   python server.py
-   python client.py
-
+python server.py
+python client.py
